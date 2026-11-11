@@ -2,6 +2,8 @@ from fastapi import FastAPI, HTTPException, status
 from pydantic import BaseModel
 from typing import Dict
 
+import utils.transport
+import utils.session
 app = FastAPI(title="API Bodega - Reto Integrador")
 
 # Modelo Pydantic con al menos 3 campos
